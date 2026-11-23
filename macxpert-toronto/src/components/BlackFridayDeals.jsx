@@ -19,7 +19,7 @@ export default function BlackFridayDeals() {
         <div className="sec-head reveal">
           <p className="eyebrow center">Limited Time</p>
           <h2>Black Friday Deals</h2>
-          <p>Our Black Friday offers, in store at MacXpert Toronto. Mention the deal when you come in or call us at {SHOP.phoneDisplay}.</p>
+          <p>Our Black Friday offers, in store at MacXperts Toronto. Mention the deal when you come in or call us at {SHOP.phoneDisplay}.</p>
         </div>
         <div className="bf-grid">
           {DEALS.map((d) => (

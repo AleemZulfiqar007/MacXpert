@@ -15,7 +15,7 @@ const PinIcon = () => (<svg width="18" height="18" viewBox="0 0 24 24" fill="non
 export default function ServicePage({ page, onBook }) {
   useEffect(() => {
     const prev = document.title
-    document.title = `${page.title} in Toronto — MacXpert Toronto`
+    document.title = `${page.title} in Toronto — MacXperts Toronto`
     return () => { document.title = prev }
   }, [page])
 
@@ -32,7 +32,7 @@ export default function ServicePage({ page, onBook }) {
         <p className="sp-crumb"><a href="#top">Home</a> &nbsp;›&nbsp; <a href="#services">Services</a> &nbsp;›&nbsp; {page.title}</p>
         <div className="sp-hero reveal">
           <div>
-            <p className="eyebrow">MacXpert Toronto — Services</p>
+            <p className="eyebrow">MacXperts Toronto — Services</p>
             <h1>{page.title}</h1>
             <p className="intro">{page.intro}</p>
             <p className="sp-covers">{page.covers}</p>

@@ -63,7 +63,7 @@ const BOOKING_EMAIL_ENDPOINT = 'https://formsubmit.co/ajax/hello@macxperts.ca'
 
 function sendBookingEmail(booking, live) {
   const body = {
-    _subject: `New repair booking ${booking.ref} — ${booking.device} (${booking.issue}). MacXpert Toronto`,
+    _subject: `New repair booking ${booking.ref} — ${booking.device} (${booking.issue}). MacXperts Toronto`,
     _template: 'table',
     _captcha: 'false',
     'Booking reference': booking.ref,
@@ -156,7 +156,7 @@ export default function Booking({ device, issue, onDeviceChange, onIssueChange, 
     onIssueChange(ISSUES['iPhone'][0])
   }
 
-  const mailHref = booking ? `mailto:${SHOP.email}?subject=${encodeURIComponent(`Repair booking ${booking.ref} — ${booking.device} ${booking.issue}`)}&body=${encodeURIComponent(`Hi MacXpert Toronto,\n\nBooking reference: ${booking.ref}\nName: ${booking.name}\nPhone: ${booking.phone}\nDevice: ${booking.model ? booking.model + ' — ' : ''}${booking.device}\nIssue: ${booking.issue}\nPreferred date: ${booking.date}\nMethod: ${booking.method}\nNotes: ${booking.notes || '—'}\n\nPlease confirm my booking. Thank you!`)}` : '#'
+  const mailHref = booking ? `mailto:${SHOP.email}?subject=${encodeURIComponent(`Repair booking ${booking.ref} — ${booking.device} ${booking.issue}`)}&body=${encodeURIComponent(`Hi MacXperts Toronto,\n\nBooking reference: ${booking.ref}\nName: ${booking.name}\nPhone: ${booking.phone}\nDevice: ${booking.model ? booking.model + ' — ' : ''}${booking.device}\nIssue: ${booking.issue}\nPreferred date: ${booking.date}\nMethod: ${booking.method}\nNotes: ${booking.notes || '—'}\n\nPlease confirm my booking. Thank you!`)}` : '#'
 
   return (
     <section id="booking">
@@ -201,7 +201,7 @@ export default function Booking({ device, issue, onDeviceChange, onIssueChange, 
                 </div>
                 {err && <p className="err" id="formErr" role="alert" style={{ display: 'block' }}>{err}</p>}
                 <form onSubmit={submit} noValidate action="https://formsubmit.co/hello@macxperts.ca" method="POST">
-                  <input type="hidden" name="_subject" value="New repair booking — MacXpert Toronto" />
+                  <input type="hidden" name="_subject" value="New repair booking — MacXperts Toronto" />
                   <input type="hidden" name="_template" value="table" />
                   <input type="hidden" name="_captcha" value="false" />
                   <input type="hidden" name="google_rating" value={ratingLine} />

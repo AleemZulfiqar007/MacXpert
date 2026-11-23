@@ -1,4 +1,4 @@
-# MacXpert Toronto — Website Source Code
+# MacXperts Toronto — Website Source Code
 
 > **Preview parity (Nov 9, 2026 rebuild):** this code was rebuilt page by
 > page from the hosted preview, so the download now matches the preview
@@ -14,7 +14,7 @@
 > price is confirmed in store before any work starts.
 
 Business details (address, phone, hours) come from the shop's Google
-Business listing. The site is branded **MacXpert Toronto**; the listing
+Business listing. The site is branded **MacXperts Toronto**; the listing
 itself shows the shop's previous name, MacTech.
 
 ## Run it on your computer

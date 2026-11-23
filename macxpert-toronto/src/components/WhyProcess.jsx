@@ -23,7 +23,7 @@ export function WhyUs() {
       <div className="wrap">
         <div className="sec-head reveal">
           <p className="eyebrow center">Top Reasons</p>
-          <h2>Why choose MacXpert?</h2>
+          <h2>Why choose MacXperts?</h2>
         </div>
         <div className="why-grid">
           {WHY.map(([t, p]) => (

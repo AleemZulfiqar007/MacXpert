@@ -15,7 +15,7 @@ const HOW_STEPS = [
 
 function sendSellEmail(req) {
   const body = {
-    _subject: `New sell / trade-in request ${req.ref} — ${req.brand} ${req.model} (${req.estimated}) — MacXpert Toronto`,
+    _subject: `New sell / trade-in request ${req.ref} — ${req.brand} ${req.model} (${req.estimated}) — MacXperts Toronto`,
     _template: 'table',
     _captcha: 'false',
     'Request reference': req.ref,
@@ -39,7 +39,7 @@ function sendSellEmail(req) {
 export default function SellYourDevice({ showToast }) {
   useEffect(() => {
     const prev = document.title
-    document.title = 'Sell Your Device — MacXpert Toronto'
+    document.title = 'Sell Your Device — MacXperts Toronto'
     return () => { document.title = prev }
   }, [])
 
@@ -111,7 +111,7 @@ export default function SellYourDevice({ showToast }) {
       <div className="wrap">
         <p className="sp-crumb"><a href="#top">Home</a> &nbsp;›&nbsp; Sell Your Device</p>
         <div className="sec-head left reveal" style={{ marginBottom: 28 }}>
-          <p className="eyebrow">MacXpert Toronto — Trade-In</p>
+          <p className="eyebrow">MacXperts Toronto — Trade-In</p>
           <h1 style={{ fontSize: 'clamp(2.1rem,4.2vw,3.1rem)', fontWeight: 900, margin: '12px 0 14px' }}>Sell Your Device</h1>
           <p className="lead" style={{ margin: 0, maxWidth: '62ch' }}>Got a phone you no longer need? Get an instant estimate below, then bring it in — we check it in store, confirm the final value with you, and complete the sale in store.</p>
         </div>
@@ -184,7 +184,7 @@ export default function SellYourDevice({ showToast }) {
                 </div>
                 {err && <p className="err" id="sellFormErr" role="alert" style={{ display: 'block' }}>{err}</p>}
                 <form onSubmit={submit} noValidate action="https://formsubmit.co/hello@macxperts.ca" method="POST">
-                  <input type="hidden" name="_subject" value="New sell / trade-in request — MacXpert Toronto" />
+                  <input type="hidden" name="_subject" value="New sell / trade-in request — MacXperts Toronto" />
                   <input type="hidden" name="_template" value="table" />
                   <input type="hidden" name="_captcha" value="false" />
                   <input type="hidden" name="brand" value={brand} />

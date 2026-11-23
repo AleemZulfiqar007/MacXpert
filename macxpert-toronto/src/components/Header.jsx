@@ -21,8 +21,8 @@ export default function Header() {
       </div>
       <header className="nav">
         <div className="wrap nav-inner">
-          <a className="logo" href="#top" aria-label="MacXpert Toronto home">
-            <img src="/images/logo.png" alt="MacXpert Toronto" style={{ height: 44, width: 'auto', display: 'block' }} />
+          <a className="logo" href="#top" aria-label="MacXperts Toronto home">
+            <img src="/images/logo.png" alt="MacXperts Toronto" style={{ height: 44, width: 'auto', display: 'block' }} />
           </a>
           <button className="burger" aria-label="Open menu" aria-expanded={open} onClick={() => setOpen(!open)}>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>

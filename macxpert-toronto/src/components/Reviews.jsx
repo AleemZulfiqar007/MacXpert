@@ -34,7 +34,7 @@ export default function Reviews() {
           </div>
           <div>
             <h3 style={{ fontSize: '1.15rem', marginBottom: 6 }}>See what our customers say</h3>
-            <p style={{ margin: 0, color: 'var(--ink-2)', fontSize: '.95rem' }}>From cracked iPhone screens to board-level MacBook repairs, St Clair West trusts MacXpert with its devices. Our reviews load from our Google listing. Tap below to read them on Google, or share your own experience there.</p>
+            <p style={{ margin: 0, color: 'var(--ink-2)', fontSize: '.95rem' }}>From cracked iPhone screens to board-level MacBook repairs, St Clair West trusts MacXperts with its devices. Our reviews load from our Google listing. Tap below to read them on Google, or share your own experience there.</p>
             <div className="g-actions">
               <a className="btn btn-primary" href={listingUrl} target="_blank" rel="noopener">Read our Google reviews →</a>
               <a className="btn btn-outline" href={listingUrl} target="_blank" rel="noopener">Review us on Google</a>

@@ -16,7 +16,7 @@ const HOW_STEPS = [
 
 function sendBuyEmail(req) {
   const body = {
-    _subject: `New buy-a-phone request ${req.ref} — ${req.brand} ${req.model} — MacXpert Toronto`,
+    _subject: `New buy-a-phone request ${req.ref} — ${req.brand} ${req.model} — MacXperts Toronto`,
     _template: 'table',
     _captcha: 'false',
     'Request reference': req.ref,
@@ -37,7 +37,7 @@ function sendBuyEmail(req) {
 export default function BuyAPhone({ showToast }) {
   useEffect(() => {
     const prev = document.title
-    document.title = 'Buy a Phone — MacXpert Toronto'
+    document.title = 'Buy a Phone — MacXperts Toronto'
     return () => { document.title = prev }
   }, [])
 
@@ -93,7 +93,7 @@ export default function BuyAPhone({ showToast }) {
       <div className="wrap">
         <p className="sp-crumb"><a href="#top">Home</a> &nbsp;›&nbsp; Buy a Phone</p>
         <div className="sec-head left reveal" style={{ marginBottom: 28 }}>
-          <p className="eyebrow">MacXpert Toronto — Buy a Phone</p>
+          <p className="eyebrow">MacXperts Toronto — Buy a Phone</p>
           <h1 style={{ fontSize: 'clamp(2.1rem,4.2vw,3.1rem)', fontWeight: 900, margin: '12px 0 14px' }}>Buy a Phone</h1>
           <p className="lead" style={{ margin: 0, maxWidth: '62ch' }}>Looking for your next phone? Pick the brand and model you want below and send us your details — the owner will call you with the price/quote. No prices online, no obligation.</p>
         </div>
@@ -118,7 +118,7 @@ export default function BuyAPhone({ showToast }) {
                 <p className="sub">Select your phone, add your details, and we will call you with the price/quote.</p>
                 {err && <p className="err" id="buyFormErr" role="alert" style={{ display: 'block' }}>{err}</p>}
                 <form onSubmit={submit} noValidate action="https://formsubmit.co/hello@macxperts.ca" method="POST">
-                  <input type="hidden" name="_subject" value="New buy-a-phone request — MacXpert Toronto" />
+                  <input type="hidden" name="_subject" value="New buy-a-phone request — MacXperts Toronto" />
                   <input type="hidden" name="_template" value="table" />
                   <input type="hidden" name="_captcha" value="false" />
                   <input type="hidden" name="brand" value={brand} />

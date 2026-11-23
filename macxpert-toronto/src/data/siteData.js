@@ -4,7 +4,7 @@
 // price is confirmed with the customer before any work starts.
 
 export const SHOP = {
-  name: "MacXpert Toronto",
+  name: "MacXperts Toronto",
   address: "1022 St Clair Ave W, Toronto, ON M6E 1A4",
   phoneDisplay: "+1 (647) 569-6360",
   phoneHref: "tel:+16475696360",
@@ -95,7 +95,7 @@ export const HOURS = [
 export const POLICIES = [
   {
     id: "privacy", title: "Privacy Policy", icon: "shield",
-    intro: "MacXpert Toronto respects your privacy. This policy explains what we collect and why.", introBold: [],
+    intro: "MacXperts Toronto respects your privacy. This policy explains what we collect and why.", introBold: [],
     bullets: [
       ["What we collect:", "your name, phone number and email when you book a repair, plus details about your device and its fault."],
       ["How we use it:", "only to manage your booking, carry out your repair, and contact you about its status. We never sell your information."],
@@ -106,7 +106,7 @@ export const POLICIES = [
   },
   {
     id: "refunds", title: "Refund & Exchange Policy", icon: "refund",
-    intro: "No refunds. All sales at MacXpert Toronto are final. We do not offer refunds on products or completed repairs.", introBold: ["No refunds."],
+    intro: "No refunds. All sales at MacXperts Toronto are final. We do not offer refunds on products or completed repairs.", introBold: ["No refunds."],
     bullets: [
       ["Defective goods:", "if an item you bought from us is defective, we will exchange it for the same or an equivalent item."],
       ["Proof of purchase:", "please bring your receipt and the item in its original condition for any exchange."],
@@ -250,7 +250,7 @@ export const SERVICE_PAGES = [
   {
     slug: "iphone", title: "iPhone Repair", device: "iPhone", issue: null, note: null,
     img: "/images/iphone.jpg", alt: "Cracked iPhone screen held in hand before repair",
-    intro: "Cracked screen, dying battery or a back glass in pieces? Most iPhone repairs at MacXpert Toronto are done the same day, with parts calibrated for touch and colour — and walk-ins are always welcome at our St Clair Ave W store.",
+    intro: "Cracked screen, dying battery or a back glass in pieces? Most iPhone repairs at MacXperts Toronto are done the same day, with parts calibrated for touch and colour — and walk-ins are always welcome at our St Clair Ave W store.",
     covers: "Covers iPhone models with OLED and LCD displays.",
     turnaround: "Most repairs same-day",
     repairs: [
