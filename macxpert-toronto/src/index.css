@@ -109,6 +109,10 @@ section.soft{background:var(--bg-soft)}
 .svc-body .btn{align-self:flex-start;background:transparent;color:var(--brand);border:1.5px solid var(--line-strong)}
 .svc-body .btn:hover{border-color:var(--brand);background:var(--accent-soft)}
 
+/* Location map embed (Visit the store panel) */
+.map-embed{margin-top:18px;border-radius:12px;overflow:hidden;height:260px;border:1px solid var(--line)}
+.map-embed iframe{display:block;width:100%;height:100%;border:0}
+
 /* Why */
 .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 34px}
 @media(max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr)}}
