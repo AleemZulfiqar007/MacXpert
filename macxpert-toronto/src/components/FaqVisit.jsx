@@ -44,7 +44,7 @@ export default function FaqVisit() {
               <div><span className="ic"><Mail /></span><div><b>{SHOP.email}</b><span>Replies within one business day</span></div></div>
             </div>
             <div className="map-embed">
-              <iframe src="https://storage.googleapis.com/maps-solutions-qxmvj7z4b8/commutes/1im7/commutes.html" width="100%" height="100%" style={{ border: 0 }} loading="lazy" title="Map and directions to MacXperts Toronto"></iframe>
+              <iframe src="https://www.google.com/maps?q=1022%20St%20Clair%20Ave%20W%2C%20Toronto%2C%20ON%20M6E%201A4&output=embed" width="100%" height="100%" style={{ border: 0 }} loading="lazy" title="Map and directions to MacXperts Toronto"></iframe>
             </div>
             <h4 style={{ margin: '22px 0 6px' }}>Opening hours</h4>
             <table className="hours"><tbody>
