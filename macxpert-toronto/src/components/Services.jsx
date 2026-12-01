@@ -1,17 +1,17 @@
 import { SERVICES } from '../data/siteData.js'
 
-// 12 separate service cards, exactly as on the preview: image (linked to
-// the service page where the card has one), title, text, a green
-// "Free diagnostics" pill plus the card's own time pill, a
-// "Book this repair →" button and — for the 8 cards with a service
-// page — a "View service page →" link.
+// 9 service cards with photos, exactly as on the live site: image (linked
+// to the service page where the card has one), title, text, a Diagnostics
+// pill plus the card's own time pill, a "Book this repair →" button and —
+// for the 8 cards with a service page — a "View service page →" link.
+// The section itself is dark blue (see the #services rules in index.css).
 export default function Services({ onBookService, onBookDevice }) {
   return (
     <section id="services">
       <div className="wrap">
         <div className="sec-head reveal">
-          <p className="eyebrow center">Issues We Repair</p>
-          <h2>Your one-stop solution for every gadget repair</h2>
+          <p className="eyebrow center">Repair Services</p>
+          <h2>What can we fix for you?</h2>
           <p>Every repair starts with diagnostics. We confirm the exact price with you in store after diagnosis, before any repair begins, so there are no surprises.</p>
         </div>
         <div className="svc-grid">
