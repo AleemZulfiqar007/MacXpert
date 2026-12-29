@@ -26,6 +26,7 @@ export const ISSUES = {
   "Smartwatch": ["Cracked screen", "Battery replacement", "Won't turn on"],
   "TV": ["No picture / blank screen", "Sound problems", "Won't turn on", "Won't connect / smart app issues", "Lines or spots on screen"],
   "Data Recovery": ["Deleted files / formatted drive", "Dead hard drive / SSD", "Phone data recovery", "RAID / NAS failure", "Not sure what's wrong"],
+  "Projector": ["Won't turn on", "No display / black screen", "Blurry or distorted image", "White or black dots on screen", "Overheating / shuts down", "Lamp / bulb replacement", "HDMI port not working", "Not sure what's wrong"],
   "Other": ["Cracked screen", "Battery problem", "Water / liquid damage", "Software problem", "Won't turn on", "Not sure what's wrong"]
 };
 export const DEVICES = Object.keys(ISSUES);
@@ -42,6 +43,7 @@ export const TURNAROUNDS = {
   "Smartwatch": { time: "1–2 days", note: "Most smartwatch repairs are finished within one to two days." },
   "TV": { time: "In-home visits available", note: "We come to you. Your visit timing is confirmed when we call to confirm your booking." },
   "Data Recovery": { time: "Software cases 24–48 hours", note: "Complex physical recovery takes longer and is confirmed after the assessment. No data, no fee." },
+  "Projector": { time: "Confirmed after diagnostics", note: "Most projector faults are diagnosed in store. We confirm your timeline along with your price, before any work begins." },
   "Other": { time: "Confirmed after diagnostics", note: "Once we've seen the device, we confirm your timeline along with your price. Before any work begins." }
 };
 export const ISSUE_TURNAROUNDS = {
@@ -51,8 +53,8 @@ export const ISSUE_TURNAROUNDS = {
   "Water / liquid damage": { time: "Assessed after cleaning & diagnosis", note: "Liquid damage is timed and priced only after ultrasonic cleaning and a full diagnosis." }
 };
 
-// Homepage services grid — 12 SEPARATE cards, exactly as on the preview.
-// `route` is the service page the card links to (8 cards have one);
+// Homepage services grid — separate cards.
+// `route` is the service page the card links to;
 // `device` is the booking-form device the card preselects.
 export const SERVICES = [
   { route: "iphone", device: "iPhone", img: "/images/iphone.jpg", alt: "Cracked iPhone screen held in hand before repair", title: "iPhone Repair", text: "Is a cracked screen, shattered back glass, or a failing battery slowing you down? At our St Clair Ave W store, we specialize in professional iPhone repair, including screens, back glass, batteries, and more.", time: "Most repairs same-day" },
@@ -66,7 +68,8 @@ export const SERVICES = [
   // { device: "Smartwatch", img: "/images/hero.jpg", alt: "Technician repairing small devices at a workbench", title: "Smartwatch Repair", text: "Whether your smartwatch has a cracked screen, faulty sensors, or battery problems, our experts bring it back to perfect sync and function.", time: "1–2 days" },
   { route: "data-recovery", device: "Data Recovery", img: "/images/data-recovery.jpg", alt: "Hard drives on a bench during a data recovery assessment", title: "Data Recovery", text: "Losing access to critical files, business documents, or irreplaceable family memories is stressful, but it doesn't have to be permanent. We recover HDD, SSD, RAID, and phone data. No data, no fee.", time: "Software cases 24–48 hours" },
   // { device: "TV", img: "/images/tv.webp", alt: "Technician repairing the internal electronics of a wall-mounted TV during an in-home visit", title: "In-Home TV Repair", text: "A sudden blank screen, distorted audio, or a television that refuses to connect to your streaming apps can disrupt your whole evening. Book an in-home visit, and we'll fix it where it sits.", time: "In-home visits available" },
-  { device: "Game Console", img: "/images/playstation.jpg", alt: "Black PlayStation DualSense controller on a white background", title: "Game Console Repair", text: "PS5, Xbox, and Switch. HDMI ports, overheating, disc drives, and controller drift, all tested properly before pickup.", time: "Same day or 2 days" }
+  { device: "Game Console", img: "/images/playstation.jpg", alt: "Black PlayStation DualSense controller on a white background", title: "Game Console Repair", text: "PS5, Xbox, and Switch. HDMI ports, overheating, disc drives, and controller drift, all tested properly before pickup.", time: "Same day or 2 days" },
+  { route: "projector", device: "Projector", img: "/images/projector.jpg", alt: "Silver video projector with its lens glowing blue on a table", title: "Projector Repair", text: "Won't turn on, blurry image, white dots on the screen, or overheating and shutting down? We repair home theatre, office and classroom projectors — Epson, BenQ, Sony, Optoma and more.", time: "Confirmed after diagnostics" }
 ];
 
 export const FAQS = [
@@ -337,10 +340,26 @@ export const SERVICE_PAGES = [
       ["Deletion & formatting recovery", "Accidental deletion and formatting recovery — stop using the device and bring it in, it improves the chances."]
     ],
     extra: { title: "No data, no fee", text: "You only pay if your data is recovered. Your data is kept confidential throughout — we never access or share your files beyond the recovery itself." }
+  },
+  {
+    slug: "projector", title: "Projector Repair", device: "Projector", issue: null, note: null,
+    img: "/images/projector.jpg", alt: "Silver video projector with its lens glowing blue on a table",
+    intro: "Bring your big screen back to life! At MacXperts Toronto we offer professional projector repair for home theatres, offices, schools, businesses and commercial spaces. Whether your projector won't turn on, displays a blurry image or keeps overheating, our experienced technicians are here to help — starting with diagnostics and a confirmed quote before any work begins.",
+    covers: "Brands we service: Epson, BenQ, Sony, Optoma, ViewSonic, LG, Samsung, Acer, Panasonic, NEC, XGIMI, Anker Nebula and many more.",
+    turnaround: "Confirmed after diagnostics",
+    repairs: [
+      ["No power / won't turn on", "Projectors that won't turn on, or show no display or a black screen — diagnosed down to the power supply and motherboard."],
+      ["Blurry or distorted image", "Blurry, distorted or discoloured pictures, and white or black dots on the screen — DLP chip and optical faults repaired properly."],
+      ["Lamp & bulb replacement", "Dim picture or a lamp warning light? Projector lamps and bulbs replaced with quality parts."],
+      ["Overheating & shutdown", "Overheating and automatic shutdowns fixed with cooling-fan replacement, internal dust removal and lens cleaning."],
+      ["HDMI & port repair", "HDMI and charging-port faults, plus audio and connectivity issues, repaired at component level."],
+      ["Motherboard & DLP chip repair", "Advanced motherboard-level repairs, including power-supply repair and DLP chip replacement."]
+    ],
+    extra: { title: "Repair before you replace", text: "Don't spend hundreds or thousands of dollars replacing your projector before exploring your repair options. Bring it to MacXperts for a professional diagnosis and repair estimate. We repair home theatre, business and office, 4K and Full HD, LED and laser, LCD and DLP, portable and mini, short throw and ultra short throw, and smart and gaming projectors — serving Toronto, Oakville, Brampton and the GTA." }
   }
 ];
 
 // Dropdown / footer order for the service pages, as on the preview.
-export const SERVICE_ORDER = ["macbook", "imac", "iphone", "samsung", "laptop", "motherboard", "liquid-damage", "data-recovery"];
+export const SERVICE_ORDER = ["macbook", "imac", "iphone", "samsung", "laptop", "motherboard", "liquid-damage", "data-recovery", "projector"];
 export const servicePageBySlug = (slug) => SERVICE_PAGES.find((p) => p.slug === slug);
 export const orderedServicePages = () => SERVICE_ORDER.map((s) => servicePageBySlug(s)).filter(Boolean);
