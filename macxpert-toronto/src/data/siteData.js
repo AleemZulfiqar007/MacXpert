@@ -8,7 +8,7 @@ export const SHOP = {
   address: "1022 St Clair Ave W, Toronto, ON M6E 1A4",
   phoneDisplay: "+1 (647) 569-6360",
   phoneHref: "tel:+16475696360",
-  email: "hello@macxperts.ca",
+  email: "aleemzulfiqar7@gmail.com",
   mapsUrl: "https://maps.app.goo.gl/ZVXv3ArpgyCwYCdQ6?g_st=ic",
 };
 export const GOOGLE_LISTING_URL = "https://maps.app.goo.gl/ZVXv3ArpgyCwYCdQ6?g_st=ic";
@@ -101,7 +101,7 @@ export const POLICIES = [
       ["How we use it:", "only to manage your booking, carry out your repair, and contact you about its status. We never sell your information."],
       ["Your device data:", "our technicians do not access, copy or share your personal files, photos or messages during a repair."],
       ["Sharing:", "we share information only with service providers needed to complete your repair (for example, mail carriers for mail-in repairs), or when required by law."],
-      ["Your rights:", "contact us at hello@macxperts.ca to see, correct or delete the personal information we hold about you."]
+      ["Your rights:", "contact us at aleemzulfiqar7@gmail.com to see, correct or delete the personal information we hold about you."]
     ]
   },
   {
