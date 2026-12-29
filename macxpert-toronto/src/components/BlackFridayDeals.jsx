@@ -1,15 +1,12 @@
 import { SHOP } from '../data/siteData.js'
 
-// Black Friday offers — exactly the six deals the shop picked from
-// Mobify Mobiles' Black Friday page (Nov 11, 2026). No other offers or
-// device prices from that page are included.
+// Black Friday offers — same four deals, titles and wording as the
+// deals pop-up (DealsPopup.jsx), so the section and the pop-up match.
 const DEALS = [
-  { offer: '$20 OFF', detail: 'Battery replacement', cta: 'Book a Repair', href: '#booking' },
-  { offer: '$20 OFF', detail: 'Screen replacement', cta: 'Book a Repair', href: '#booking' },
-  { offer: '20% OFF', detail: 'Cases and screen protectors', cta: 'Call the shop', href: null },
-  { offer: '$50 OFF', detail: 'Phones over $1,000', cta: 'Call the shop', href: null },
-  { offer: 'FREE SCREEN PROTECTOR', detail: 'With phones over $300', cta: 'Call the shop', href: null },
-  { offer: 'Freedom $40 · 71GB', detail: 'Roaming in 120+ destinations', cta: 'Call the shop', href: null },
+  { title: 'Phones On Sale', offer: 'ON SALE', text: 'Certified Pre-Owned smartphones, tested, unlocked & backed by a 90-day warranty', cta: 'Buy a Phone', href: '#/buy-a-phone' },
+  { title: 'Battery Replacements', offer: '$20 OFF', text: 'Fast, same-day battery swaps for iPhone, Android, MacBook & more', cta: 'Book a Repair', href: '#booking' },
+  { title: 'All Other Repairs', offer: '10% OFF', text: 'Screens, logic boards, charging ports, laptops, tablets & consoles', cta: 'Book a Repair', href: '#booking' },
+  { title: 'Free Mobile Screen Protector', offer: 'FREE', text: 'Free with any screen repair or when buying a Certified Pre-Owned phone (while quantities last).', cta: 'Book a Repair', href: '#booking' },
 ]
 
 export default function BlackFridayDeals() {
@@ -23,10 +20,11 @@ export default function BlackFridayDeals() {
         </div>
         <div className="bf-grid">
           {DEALS.map((d) => (
-            <div className="bf-card reveal" key={`${d.offer}-${d.detail}`}>
+            <div className="bf-card reveal" key={d.title}>
               <span className="bf-tag">Black Friday</span>
-              <h3>{d.offer}</h3>
-              <p>{d.detail}</p>
+              <h3 className="bf-title">{d.title}</h3>
+              <span className="bf-offer">{d.offer}</span>
+              <p>{d.text}</p>
               {d.href
                 ? <a className="btn btn-primary btn-sm" href={d.href}>{d.cta} →</a>
                 : <a className="btn btn-sm bf-call" href={SHOP.phoneHref}>{d.cta}</a>}

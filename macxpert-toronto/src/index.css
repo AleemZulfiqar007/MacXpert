@@ -383,3 +383,45 @@ html,body{overflow-x:clip}
 #services .svc-body .btn:hover{border-color:#2dd4bf;background:rgba(45,212,191,.12)}
 #services .svc-link{color:#2dd4bf}
 #services .svc-link:hover{color:#7ef0dd}
+
+/* Deals pop-up — shown when the website opens (once a day per visitor).
+   Photo left, deals right, like the reference. */
+.popup-overlay{position:fixed;inset:0;z-index:200;background:rgba(6,18,30,.62);backdrop-filter:blur(3px);display:grid;place-items:center;padding:18px;animation:popupFade .25s ease}
+.popup-card{position:relative;display:grid;grid-template-columns:.92fr 1.08fr;width:100%;max-width:880px;max-height:calc(100vh - 36px);background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);animation:popupIn .3s cubic-bezier(.22,.61,.36,1)}
+.popup-close{position:absolute;top:12px;right:12px;z-index:2;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:1rem;cursor:pointer;display:grid;place-items:center}
+.popup-close:hover{background:rgba(255,255,255,.28)}
+.popup-media{position:relative;min-height:100%}
+.popup-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.popup-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,18,30,.82))}
+.popup-media-text{position:absolute;left:20px;right:20px;bottom:18px;z-index:1;color:#fff}
+.popup-media-text b{display:block;font-size:1.15rem;line-height:1.2}
+.popup-media-text span{font-size:.85rem;color:#c7d8e0}
+.popup-body{display:flex;flex-direction:column;overflow-y:auto}
+.popup-head{background:#0a1a29;color:#fff;padding:22px 60px 20px 26px}
+.popup-head p{margin:0 0 6px;font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#2dd4bf}
+.popup-head h2{color:#fff;font-size:clamp(1.35rem,2.6vw,1.8rem)}
+.popup-rows{padding:8px 26px 24px}
+.popup-row{padding:14px 0;border-bottom:1px solid var(--line)}
+.popup-row-top{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.popup-row h3{font-size:1.02rem}
+.popup-row-top span{font-weight:800;color:var(--brand-bright);white-space:nowrap}
+.popup-row p{margin:4px 0 0;color:var(--ink-2);font-size:.9rem}
+.popup-foot{margin:16px 0 18px;color:var(--ink-3);font-size:.85rem}
+.popup-actions{display:flex;gap:12px}
+.popup-actions .btn{flex:1;justify-content:center}
+@keyframes popupFade{from{opacity:0}to{opacity:1}}
+@keyframes popupIn{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:760px){
+  .popup-overlay{padding:12px}
+  .popup-card{grid-template-columns:1fr;max-height:calc(100vh - 24px)}
+  .popup-media{min-height:150px}
+  .popup-media-text b{font-size:1rem}
+  .popup-head{padding:18px 54px 16px 20px}
+  .popup-rows{padding:4px 20px 20px}
+  .popup-actions{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){.popup-overlay,.popup-card{animation:none}}
+
+/* Black Friday deal cards — title + offer, matching the deals pop-up */
+.bf-card h3.bf-title{color:var(--ink);font-size:1.15rem}
+.bf-offer{font-size:1.3rem;font-weight:900;color:var(--brand-bright);line-height:1.1}

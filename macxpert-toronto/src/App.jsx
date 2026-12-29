@@ -8,6 +8,7 @@ import ServicePage from './components/ServicePage.jsx'
 import SellYourDevice from './components/SellYourDevice.jsx'
 import BuyAPhone from './components/BuyAPhone.jsx'
 import BlackFridayDeals from './components/BlackFridayDeals.jsx'
+import DealsPopup from './components/DealsPopup.jsx'
 import { WhyUs, Process } from './components/WhyProcess.jsx'
 import Booking from './components/Booking.jsx'
 import Reviews from './components/Reviews.jsx'
@@ -184,6 +185,7 @@ export default function App() {
         </main>
       )}
       <Footer />
+      <DealsPopup onBook={goToBooking} />
       <div className={`toast${toast ? ' show' : ''}`} role="status">{toast}</div>
     </>
   )
