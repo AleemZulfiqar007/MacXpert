@@ -3,11 +3,10 @@ import { SHOP } from '../data/siteData.js'
 
 // Deals pop-up shown when someone opens the website: photo on the left,
 // deals list on the right, Book / Call buttons at the bottom. It shows
-// once a day per visitor (remembered in localStorage) so it doesn't nag
-// on every visit — change SHOW_AGAIN_AFTER to 0 to show it every time.
-// The deals match the Black Friday Deals section on the homepage.
+// every time the website opens or refreshes. To show it only once a day
+// per visitor instead, set SHOW_AGAIN_AFTER to 24 * 60 * 60 * 1000.
 const STORAGE_KEY = 'mx-deals-popup-seen'
-const SHOW_AGAIN_AFTER = 24 * 60 * 60 * 1000 // once a day
+const SHOW_AGAIN_AFTER = 0 // every open / refresh
 
 const ROWS = [
   { title: 'Phones On Sale', offer: 'ON SALE', text: 'Certified Pre-Owned smartphones, tested, unlocked & backed by a 90-day warranty' },
